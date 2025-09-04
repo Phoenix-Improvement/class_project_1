@@ -1,0 +1,15 @@
+/* Navigation bar styles */
+nav {
+    text-align: center;
+}
+
+nav a {
+    color: blue;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
